@@ -1,0 +1,17 @@
+[
+  {
+    "case_id": "eval-001",
+    "prompt": "Summarize our API rate-limit retry policy from the attached spec.",
+    "allowed_facts": ["429", "Retry-After", "exponential backoff", "3 attempts"],
+    "model_a": {
+      "name": "Model-A",
+      "response": "Use exponential backoff up to 3 attempts and honor the Retry-After header on 429 responses.",
+      "ratings": {"factuality": 5, "helpfulness": 5, "clarity": 5, "tone": 5}
+    },
+    "model_b": {
+      "name": "Model-B",
+      "response": "Retry 10 times immediately on any error without waiting.",
+      "ratings": {"factuality": 2, "helpfulness": 2, "clarity": 4, "tone": 4}
+    }
+  }
+]
